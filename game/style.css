@@ -1,0 +1,37 @@
+/* Starlight Surveyor — page chrome. The game itself draws on the canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  height: 100%;
+  font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+#stage {
+  width: min(1280px, 100vw);
+}
+
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #04060f;
+  border: 1px solid #1b2b4a;
+  box-sizing: border-box;
+  box-shadow: 0 0 48px rgba(40, 90, 180, 0.25);
+}
+
+#hint {
+  color: #8fa8cc;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  text-align: center;
+  padding: 8px 4px 0;
+}
